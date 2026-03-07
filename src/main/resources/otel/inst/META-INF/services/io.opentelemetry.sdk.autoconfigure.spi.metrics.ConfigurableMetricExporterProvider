@@ -1,0 +1,6 @@
+io.opentelemetry.exporter.logging.internal.LoggingMetricExporterProvider
+io.opentelemetry.exporter.logging.internal.ConsoleMetricExporterProvider
+io.opentelemetry.exporter.logging.otlp.internal.metrics.LoggingMetricExporterProvider
+io.opentelemetry.exporter.logging.otlp.internal.metrics.OtlpStdoutMetricExporterProvider
+
+io.opentelemetry.exporter.otlp.internal.OtlpMetricExporterProvider

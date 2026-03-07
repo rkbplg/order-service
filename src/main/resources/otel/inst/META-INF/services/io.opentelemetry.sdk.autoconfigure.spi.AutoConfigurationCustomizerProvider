@@ -1,0 +1,6 @@
+io.opentelemetry.javaagent.tooling.AgentTracerProviderConfigurer
+io.opentelemetry.javaagent.tooling.config.ConfigurationPropertiesSupplier
+io.opentelemetry.javaagent.tooling.config.OtlpProtocolPropertiesSupplier
+io.opentelemetry.contrib.baggage.processor.BaggageProcessorCustomizer
+io.opentelemetry.javaagent.shaded.instrumentation.resources.internal.ResourceProviderPropertiesCustomizer
+io.opentelemetry.sdk.extension.incubator.metric.viewconfig.ViewConfigCustomizer

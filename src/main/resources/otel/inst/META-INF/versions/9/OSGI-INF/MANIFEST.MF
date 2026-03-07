@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Import-Package: com.oracle.svm.core.annotate;resolution:=optional,org.
+ conscrypt;resolution:=optional,org.bouncycastle.jsse;resolution:=opti
+ onal,org.bouncycastle.jsse.provider;resolution:=optional,org.openjsse
+ .javax.net.ssl;resolution:=optional,org.openjsse.net.ssl;resolution:=
+ optional,org.graalvm.nativeimage.hosted;resolution:=optional,sun.secu
+ rity.ssl;resolution:=optional,java.io,java.lang,java.lang.annotation,
+ java.lang.invoke,java.lang.ref,java.lang.reflect,java.net,java.nio.ch
+ annels,java.nio.charset,java.security,java.security.cert,java.text,ja
+ va.time,java.util,java.util.concurrent,java.util.concurrent.atomic,ja
+ va.util.logging,java.util.regex,java.util.zip,javax.net,javax.net.ssl
+ ,javax.security.auth.x500,kotlin,kotlin.annotation,kotlin.collections
+ ,kotlin.comparisons,kotlin.enums,kotlin.internal,kotlin.io,kotlin.jvm
+ ,kotlin.jvm.functions,kotlin.jvm.internal,kotlin.jvm.internal.markers
+ ,kotlin.ranges,kotlin.reflect,kotlin.sequences,kotlin.text,kotlin.tim
+ e,okio,com.oracle.svm.core.configure;resolution:=optional,dalvik.syst
+ em;resolution:=optional,org.graalvm.nativeimage;resolution:=optional
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"
+

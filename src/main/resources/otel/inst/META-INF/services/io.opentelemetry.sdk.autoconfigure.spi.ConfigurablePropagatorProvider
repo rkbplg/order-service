@@ -1,0 +1,6 @@
+io.opentelemetry.extension.trace.propagation.B3ConfigurablePropagator
+io.opentelemetry.extension.trace.propagation.B3MultiConfigurablePropagator
+io.opentelemetry.extension.trace.propagation.JaegerConfigurablePropagator
+io.opentelemetry.extension.trace.propagation.OtTraceConfigurablePropagator
+io.opentelemetry.javaagent.shaded.io.opentelemetry.contrib.awsxray.propagator.internal.AwsConfigurablePropagator
+io.opentelemetry.javaagent.shaded.io.opentelemetry.contrib.awsxray.propagator.internal.AwsXrayLambdaConfigurablePropagator

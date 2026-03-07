@@ -1,0 +1,2 @@
+io.opentelemetry.javaagent.tooling.instrumentation.http.RegexUrlTemplateCustomizerInitializer
+io.opentelemetry.javaagent.instrumentation.runtimemetrics.java8.JarAnalyzerInstaller

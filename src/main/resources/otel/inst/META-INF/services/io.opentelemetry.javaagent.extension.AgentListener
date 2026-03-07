@@ -1,0 +1,4 @@
+io.opentelemetry.javaagent.instrumentation.jmx.JmxMetricInsightInstaller
+io.opentelemetry.javaagent.instrumentation.oshi.OshiMetricsInstaller
+io.opentelemetry.javaagent.instrumentation.runtimemetrics.java17.Java17RuntimeMetricsInstaller
+io.opentelemetry.javaagent.instrumentation.runtimemetrics.java8.Java8RuntimeMetricsInstaller
