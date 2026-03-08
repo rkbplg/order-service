@@ -1,0 +1,2 @@
+INSERT INTO orders.orders VALUES (1, 1, '2026-1-25T23:33:12.130+10:00', 10);
+INSERT INTO orders.orders VALUES (2, 2, '2026-1-25T23:33:12.130+10:00', 30);
